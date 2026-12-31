@@ -8,6 +8,8 @@
 
 Khaydarin Studio는 맵 에디터 ScmDraft 2와 데이터·EUD 에디터 EUD Editor를 하나로 합친 StarCraft: Remastered용 맵 제작 도구입니다.
 
+[![viewcount](https://view.devlog.run/api/badge/v1/repo/view?icon=bolt)](https://saebyeok0306.github.io/Khaydarin-Studio)
+
 - 소개 페이지: https://saebyeok0306.github.io/Khaydarin-Studio/
 - 다운로드: [Releases](https://github.com/saebyeok0306/Khaydarin-Studio/releases)
 - 기능 건의 · 버그 제보: [Issues](https://github.com/saebyeok0306/Khaydarin-Studio/issues)
